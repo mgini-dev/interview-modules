@@ -35,7 +35,7 @@ A **mini Core Banking System API** built with Spring Boot. It includes customer 
 
 ### 1. Clone the Repository
 
-git clone https://github.com/mgini-dev/interview-modules.git
+git clone -b banking https://github.com/mgini-dev/interview-modules.git
 cd core-banking-system
 ```
 ### 2. Database Setup
